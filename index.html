@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="A JavaScript weather journal that fetches current forecast data and stores daily notes.">
+    <title>Weather Journal</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <main class="journal">
+      <header class="hero">
+        <p class="eyebrow">API practice</p>
+        <h1>Weather Journal</h1>
+        <p>Check the weather and save a quick note about the day.</p>
+      </header>
+
+      <section class="panel">
+        <form id="weather-form" class="weather-form">
+          <label>
+            City
+            <input id="city" type="text" placeholder="Lahore" required>
+          </label>
+          <label>
+            Note
+            <textarea id="note" rows="4" placeholder="Warm afternoon, good day for a walk."></textarea>
+          </label>
+          <button type="submit">Save Entry</button>
+        </form>
+
+        <article class="current" id="current-weather" aria-live="polite">
+          <p class="placeholder">Search a city to see current weather.</p>
+        </article>
+      </section>
+
+      <section class="entries" aria-labelledby="entries-title">
+        <div class="entries-head">
+          <h2 id="entries-title">Recent entries</h2>
+          <button id="clear-entries" class="ghost" type="button">Clear</button>
+        </div>
+        <div id="entry-list"></div>
+      </section>
+    </main>
+  </body>
+</html>
+
